@@ -1,0 +1,294 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #202020;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.main-header {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.top-header {
+  min-height: 75px;
+  padding: 12px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #dddddd;
+}
+
+.logo h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  color: #111111;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.header-actions input {
+  width: 250px;
+  padding: 11px 15px;
+
+  border: 1px solid #cccccc;
+  border-radius: 25px;
+
+  font-size: 14px;
+  outline: none;
+}
+
+.header-actions input:focus {
+  border-color: #333333;
+}
+
+.header-actions a {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.menu-button {
+  background: none;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+
+  min-height: 55px;
+  padding: 10px 25px;
+
+  background-color: #b80000;
+  color: #ffffff;
+}
+
+.main-navigation a {
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.main-navigation a:hover {
+  opacity: 0.9;
+  text-decoration: underline;
+  transition: 1s;
+}
+
+.main-content {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 20px 40px;
+}
+
+.top-stories {
+  display: grid;
+  grid-template-columns: 2fr 1.15fr;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.featured-story {
+  position: relative;
+  min-height: 380px;
+  overflow: hidden;
+  background-color: #222222;
+}
+
+.featured-story > img {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  position: absolute;
+  inset: 0;
+}
+
+.featured-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px;
+
+  color: #ffffff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+}
+
+.story-label {
+  display: inline-block;
+  padding: 7px 12px;
+  margin-bottom: 12px;
+
+  background-color: #b80000;
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.featured-content h2 {
+  max-width: 650px;
+  font-size: 36px;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.featured-content p {
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.featured-content a {
+  display: inline-block;
+  padding: 12px 20px;
+
+  background-color: #ffffff;
+  color: #111111;
+
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+.side-stories {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.side-story {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+
+  padding-bottom: 12px;
+  border-bottom: 1px solid #cccccc;
+}
+
+.side-story img {
+  width: 45%;
+  height: 110px;
+}
+
+.side-story div {
+  flex: 1;
+}
+
+.side-story h3 {
+  font-size: 19px;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.side-story p {
+  font-size: 13px;
+  color: #666666;
+}
+
+.news-categories {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.news-categories a {
+  height: 115px;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.news-categories img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.news-categories a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.news-categories span {
+  position: relative;
+  z-index: 1;
+}
+
+.news-categories a:hover img {
+  transform: scale(1.08);
+}
+
+.news-container {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.news-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.news-card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  display: block;
+}
+
+.news-card h3 {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 10px 0;
+  padding: 0 5px;
+}
+
+.news-card p {
+  font-size: 13px;
+  color: #666;
+  padding: 0 5px;
+}
