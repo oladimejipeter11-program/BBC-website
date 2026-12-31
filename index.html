@@ -11,27 +11,56 @@
   <body>
     <header class="main-header">
       <div class="top-header">
+        <div class="header-actions">
+          <!-- Menu Button -->
+          <button class="menu-button" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <!-- Search Button -->
+          <button class="search-button" aria-label="Search">
+            <svg
+              width="27"
+              height="27"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10.5" cy="10.5" r="7.5"></circle>
+              <path d="m16 16 5 5"></path>
+            </svg>
+          </button>
+        </div>
+
         <div class="logo">
-          <h1>B <span>B</span> <span>C</span></h1>
+          <h1><span>B</span> <span>B</span> <span>C</span></h1>
         </div>
 
         <div class="header-actions">
-          <input type="search" placeholder="Search..." />
-          <a href="#">Sign In</a>
-          <button class="menu-button">☰</button>
+          <a class="header-actions-register" href="#">Register</a>
+          <a class="header-actions-sign-in" href="#">Sign In</a>
         </div>
       </div>
 
       <nav class="main-navigation">
         <a href="index.html"> Home </a>
-        <a href="#">World</a>
-        <a href="#">Africa</a>
+        <a href="#">News</a>
+        <a href="#">Sport</a>
         <a href="#">Business</a>
         <a href="#">Technology</a>
-        <a href="#">Sport</a>
-        <a href="#">Culture</a>
         <a href="#">Health</a>
-        <a href="#">Science</a>
+        <a href="#">Culture</a>
+        <a href="#">Arts</a>
+        <a href="#">Travel</a>
+        <a href="#">Earth</a>
+        <a href="#">Audio</a>
+        <a href="#">Video</a>
+        <a href="#">Live</a>
       </nav>
     </header>
 
@@ -88,39 +117,49 @@
       </section>
 
       <section class="news-categories">
+        <a href="pages/news.html">
+          <img src="images/News.jpg" alt="NEWS from BBC" />
+          <span>NEWS</span>
+        </a>
+
         <a href="pages/world.html">
           <img src="images/earth.jpg" alt="Earth from space" />
-          <span>World</span>
+          <span>Earth</span>
         </a>
 
         <a href="pages/africa.html">
-          <img src="images/news-two.jpg" alt="African market" />
-          <span>Africa</span>
+          <img src="images/travel.png" alt="Lagos Travel" />
+          <span>Travel</span>
         </a>
 
         <a href="pages/business.html">
-          <img src="images/news-three.jpg" alt="Business and finance" />
+          <img src="images/business2.jpg" alt="Business and finance" />
           <span>Business</span>
         </a>
 
         <a href="pages/technology.html">
-          <img src="images/technology-news.jpg" alt="Technology" />
+          <img src="images/technology.png" alt="Technology" />
           <span>Technology</span>
         </a>
 
         <a href="pages/sport.html">
-          <img src="images/sport-news.jpg" alt="Sport" />
+          <img src="images/sports.png" alt="Sport" />
           <span>Sport</span>
         </a>
 
         <a href="#">
-          <img src="images/culture.jpg" alt="Cultural performance" />
+          <img src="images/culture.png" alt="Cultural performance" />
           <span>Culture</span>
         </a>
 
         <a href="#">
-          <img src="images/news-five.jpg" alt="Green forest" />
-          <span>Environment</span>
+          <img src="images/health.png" alt="Doctor checking pulse" />
+          <span>Health</span>
+        </a>
+
+        <a href="#">
+          <img src="images/arts.png" alt="an art drawing" />
+          <span>Arts</span>
         </a>
       </section>
 
@@ -166,7 +205,7 @@
           <article class="news-card">
             <img src="images/news-five.jpg" alt="Forest" />
             <h3>New forest reserve announced</h3>
-            <p>5 hours ago | Environment</p>
+            <p>5 hours ago | Earth</p>
           </article>
 
           <article class="news-card">
@@ -198,7 +237,7 @@
 
             <h3>Scientists study changes in the global environment</h3>
 
-            <p>10 hours ago | Environment</p>
+            <p>10 hours ago | Earth</p>
           </article>
         </div>
       </section>
