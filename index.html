@@ -12,14 +12,12 @@
     <header class="main-header">
       <div class="top-header">
         <div class="header-actions">
-          <!-- Menu Button -->
           <button class="menu-button" aria-label="Open menu">
             <span></span>
             <span></span>
             <span></span>
           </button>
 
-          <!-- Search Button -->
           <button class="search-button" aria-label="Search">
             <svg
               width="27"
@@ -41,15 +39,44 @@
           <h1><span>B</span> <span>B</span> <span>C</span></h1>
         </div>
 
-        <div class="header-actions">
-          <a class="header-actions-register" href="#">Register</a>
-          <a class="header-actions-sign-in" href="#">Sign In</a>
+        <div class="header-actions account-actions">
+          <div class="desktop-account">
+            <a class="desktop-account-register" href="register.html"
+              >Register</a
+            >
+            <a class="desktop-account-sign-in" href="login.html">Sign In</a>
+          </div>
+
+          <button
+            class="profile-button"
+            aria-label="Account menu"
+            aria-expanded="false"
+          >
+            <svg
+              width="30"
+              height="30"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"></path>
+            </svg>
+          </button>
+
+          <div class="account-dropdown">
+            <a href="register.html">Register</a>
+            <a href="login.html">Sign In</a>
+          </div>
         </div>
       </div>
 
       <nav class="main-navigation">
         <a href="index.html"> Home </a>
-        <a href="#">News</a>
+        <a href="/pages/news.html">News</a>
         <a href="#">Sport</a>
         <a href="#">Business</a>
         <a href="#">Technology</a>
@@ -173,7 +200,7 @@
           <article class="news-card">
             <img src="images/news-one.jpg" alt="News" />
             <h3>Aid reaches affected communities</h3>
-            <p>1 hour ago | World</p>
+            <p>1 hour ago | News</p>
           </article>
 
           <article class="news-card">

@@ -93,18 +93,18 @@ img {
   margin: 8px;
 }
 
-.header-actions-register {
+.desktop-account-register {
   background-color: black;
   color: white;
   padding: 12px 18px 8px 18px;
 }
 
-.header-actions-register:hover {
+.desktop-account-register:hover {
   opacity: 0.8;
 }
 
-.header-actions-sign-in:hover {
-  background-color: black;
+.desktop-account-sign-in:hover {
+  background-color: rgb(42, 39, 39);
   color: white;
   padding: 12px 18px 8px 18px;
 }
@@ -261,7 +261,8 @@ img {
 }
 
 .news-categories a {
-  height: 115px;
+  height: 150px;
+  min-width: 0;
   position: relative;
   overflow: hidden;
 

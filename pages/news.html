@@ -21,45 +21,82 @@
             <span></span>
           </button>
 
-          <button class="search-button" aria-label="Search"></button>
+          <button class="search-button" aria-label="Search">
+            <svg
+              width="27"
+              height="27"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10.5" cy="10.5" r="7.5"></circle>
+              <path d="m16 16 5 5"></path>
+            </svg>
+          </button>
         </div>
 
         <div class="logo">
-          <span>B</span>
-          <span>B</span>
-          <span>C</span>
+          <h1><span>B</span> <span>B</span> <span>C</span></h1>
         </div>
 
-        <div class="header-actions">
-          <a href="#">Register</a>
-          <a href="#">Sign In</a>
+        <div class="header-actions account-actions">
+          <div class="desktop-account">
+            <a class="desktop-account-register" href="register.html"
+              >Register</a
+            >
+            <a class="desktop-account-sign-in" href="login.html">Sign In</a>
+          </div>
+
+          <button
+            class="profile-button"
+            aria-label="Account menu"
+            aria-expanded="false"
+          >
+            <svg
+              width="30"
+              height="30"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"></path>
+            </svg>
+          </button>
+
+          <div class="account-dropdown">
+            <a href="register.html">Register</a>
+            <a href="login.html">Sign In</a>
+          </div>
         </div>
       </div>
 
       <nav class="main-navigation">
-        <a href="../index.html">Home</a>
-        <a href="news.html" class="active">News</a>
-        <a href="sport.html">Sport</a>
-        <a href="business.html">Business</a>
-        <a href="technology.html">Technology</a>
-        <a href="health.html">Health</a>
-        <a href="culture.html">Culture</a>
-        <a href="arts.html">Arts</a>
-        <a href="travel.html">Travel</a>
-        <a href="earth.html">Earth</a>
-        <a href="audio.html">Audio</a>
-        <a href="video.html">Video</a>
-        <a href="live.html">Live</a>
+        <a href="/index.html"> Home </a>
+        <a href="/pages/news.html">News</a>
+        <a href="#">Sport</a>
+        <a href="#">Business</a>
+        <a href="#">Technology</a>
+        <a href="#">Health</a>
+        <a href="#">Culture</a>
+        <a href="#">Arts</a>
+        <a href="#">Travel</a>
+        <a href="#">Earth</a>
+        <a href="#">Audio</a>
+        <a href="#">Video</a>
+        <a href="#">Live</a>
       </nav>
     </header>
 
     <main class="main-content">
       <section class="news-page-heading">
         <h1>NEWS</h1>
-        <p>
-          Bringing you the latest stories and developments from around the
-          world.
-        </p>
       </section>
 
       <section class="news-top-stories">
